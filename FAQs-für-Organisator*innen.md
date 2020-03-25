@@ -1,4 +1,4 @@
-##Wer kann Einkaufshilfe nutzen? 
+## Wer kann Einkaufshilfe nutzen? 
 
 Einkaufshilfe ist ein Werkzeug für alle ehrenamtlichen Helfer*innen, die denjenigen unter die Arme greifen wollen, die durch das neue Corona-Virus besonders gefährdet sind. Wer über 60 Jahre alt ist, an Vorerkrankungen leidet (z.B. Diabetes, koronare Herzkrankheit, Krebsleiden oder Lungenerkrankungen) oder immunsupprimiert ist, der braucht jetzt verstärkt Hilfe. 
 
